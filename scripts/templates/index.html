@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sentiment Analyzer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sentiment Analyzer</h1>
+        
+        <label>Model</label>
+        <select id="modelSelect">
+            {{ model_options|safe }}
+        </select>
+        
+        <label>Review</label>
+        <textarea id="review" placeholder="Enter review text..."></textarea>
+        
+        <button onclick="analyze()" id="analyzeBtn">Analyze</button>
+        
+        <div id="result">
+            <h3>Rating: <span id="ratingValue"></span></h3>
+            <p>Confidence: <span id="confidence"></span></p>
+            <p>Model: <span id="modelUsed"></span></p>
+            <div id="probBars"></div>
+        </div>
+        
+        <hr>
+        
+        <h3>Batch Predictions</h3>
+        <p>Upload a CSV with a 'review' column to get predictions for multiple reviews</p>
+        
+        <label>CSV File</label>
+        <input type="file" id="csvFile" accept=".csv">
+        
+        <button onclick="batchAnalyze()" id="batchBtn">Analyze CSV</button>
+        
+        <div id="batchStatus"></div>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>

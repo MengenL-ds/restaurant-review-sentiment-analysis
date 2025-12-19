@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+
+# Environments
+.env
+.venv
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+*~
+
+# Data files
+data/raw/*.csv
+data/raw/*.parquet
+data/preprocessed/*.parquet
+
+# Models
+*.pkl
+*.h5
+*.pth
+models/transformer/
+.env.local
+
+# Logs
+*.log
+logs/
+
+# OS
+Thumbs.db
+
+# Model checkpoints
+results/
+logs/
+checkpoints/
+
+# API cache
+.cache/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
